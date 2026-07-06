@@ -1,0 +1,21 @@
+{
+    "name": "bagisto/laravel-fedex-shipping",
+    "license": "MIT",
+    "require": {
+        "konekt/concord": "^1.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Webkul\\FedExShipping\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Webkul\\FedExShipping\\Providers\\FedExShippingServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "minimum-stability": "dev"
+}

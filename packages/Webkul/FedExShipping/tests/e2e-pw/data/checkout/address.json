@@ -1,0 +1,11 @@
+{
+    "firstName": "John",
+    "lastName": "Doe",
+    "email": "john.doe@example.com",
+    "street": "123 Main Street",
+    "country": "US",
+    "state": "NY",
+    "city": "New York",
+    "postcode": "10001",
+    "phone": "1234567890"
+}

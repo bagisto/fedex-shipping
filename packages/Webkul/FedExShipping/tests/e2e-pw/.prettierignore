@@ -1,0 +1,12 @@
+node_modules
+playwright-report
+test-results
+.state
+package-lock.json
+.env
+.env.*
+!.env.example
+*.md
+!README.md
+!AGENTS.md
+!CLAUDE.md

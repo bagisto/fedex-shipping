@@ -1,0 +1,9 @@
+{
+    "status": false,
+    "sandboxMode": "1",
+    "packagingType": "YOUR_PACKAGING",
+    "weightUnit": "LB",
+    "lengthClass": "IN",
+    "pickupPackageLocation": "FRONT",
+    "pickupBuildingType": "BUILDING"
+}
